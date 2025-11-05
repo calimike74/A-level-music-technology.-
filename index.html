@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Comprehensive differentiation framework for A-level Music Technology education">
+  <meta name="keywords" content="music technology, differentiation, A-level, education, teaching">
+  <title>A-Level Music Technology Differentiation Framework</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="src/css/styles.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎵</text></svg>">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-icon">🎵</span>
+        <span>MusicTech Diff</span>
+      </div>
+
+      <nav class="nav-menu">
+        <div class="nav-item">
+          <button id="nav-home" class="active">
+            <span>🏠</span> Home
+          </button>
+        </div>
+        <div class="nav-item">
+          <button id="nav-create">
+            <span>✏️</span> Create/Edit
+          </button>
+        </div>
+        <div class="nav-item">
+          <button id="nav-templates">
+            <span>📚</span> Templates
+          </button>
+        </div>
+        <div class="nav-item">
+          <button id="nav-saved">
+            <span>💾</span> Saved Lessons
+          </button>
+        </div>
+      </nav>
+
+      <div style="margin-top: auto; padding-top: 2rem; border-top: 1px solid var(--border-color);">
+        <p style="font-size: 0.875rem; color: var(--text-secondary);">
+          <strong>Differentiation Levels:</strong>
+        </p>
+        <div style="margin-top: 0.5rem; display: flex; flex-direction: column; gap: 0.25rem;">
+          <div style="display: flex; align-items: center; gap: 0.5rem;">
+            <div style="width: 12px; height: 12px; background: var(--foundation-color); border-radius: 2px;"></div>
+            <span style="font-size: 0.8rem;">Foundation</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 0.5rem;">
+            <div style="width: 12px; height: 12px; background: var(--developing-color); border-radius: 2px;"></div>
+            <span style="font-size: 0.8rem;">Developing</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 0.5rem;">
+            <div style="width: 12px; height: 12px; background: var(--secure-color); border-radius: 2px;"></div>
+            <span style="font-size: 0.8rem;">Secure</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 0.5rem;">
+            <div style="width: 12px; height: 12px; background: var(--advanced-color); border-radius: 2px;"></div>
+            <span style="font-size: 0.8rem;">Advanced</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <!-- Home View -->
+      <div id="view-home" class="view">
+        <div id="home-content">
+          <!-- Content will be rendered by JavaScript -->
+          <div style="text-align: center; padding: 3rem;">
+            <p>Loading...</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Create/Edit View -->
+      <div id="view-create" class="view hidden">
+        <div id="create-content">
+          <!-- Content will be rendered by JavaScript -->
+        </div>
+      </div>
+
+      <!-- Templates View -->
+      <div id="view-templates" class="view hidden">
+        <div id="templates-content">
+          <!-- Content will be rendered by JavaScript -->
+        </div>
+      </div>
+
+      <!-- Saved Lessons View -->
+      <div id="view-saved" class="view hidden">
+        <div id="saved-content">
+          <!-- Content will be rendered by JavaScript -->
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Notification Toast -->
+  <div id="notification" class="notification">
+    <!-- Notifications will be rendered here -->
+  </div>
+
+  <!-- JavaScript Modules -->
+  <script src="src/js/differentiationEngine.js"></script>
+  <script src="src/js/lessonManager.js"></script>
+  <script src="src/js/templateLibrary.js"></script>
+  <script src="src/js/core.js"></script>
+
+  <!-- Additional Information (Hidden, for SEO) -->
+  <div style="display: none;">
+    <h1>A-Level Music Technology Differentiation Framework</h1>
+    <p>
+      A comprehensive, professional-grade differentiation framework designed specifically for
+      A-level Music Technology teachers. This system supports students at all levels—from
+      beginners requiring scaffolding to advanced students needing extension activities.
+    </p>
+    <h2>Features</h2>
+    <ul>
+      <li>Four-tier differentiation system (Foundation, Developing, Secure, Advanced)</li>
+      <li>Pre-built templates covering A-level specification</li>
+      <li>Comprehensive lesson planning tools</li>
+      <li>Learning objectives aligned with Bloom's Taxonomy</li>
+      <li>Differentiated activities and resources</li>
+      <li>Assessment framework integration</li>
+      <li>Save and export functionality</li>
+    </ul>
+    <h2>Topics Covered</h2>
+    <p>
+      Recording techniques, mixing, synthesis, DAW operations, compression, EQ, MIDI,
+      audio theory, sampling, mastering, effects processing, production techniques,
+      vocal production, audio editing, studio setup, music analysis, film and game audio.
+    </p>
+  </div>
+</body>
+</html>

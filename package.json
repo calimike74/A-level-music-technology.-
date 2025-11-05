@@ -1,0 +1,19 @@
+{
+  "name": "alevel-music-tech-differentiation",
+  "version": "1.0.0",
+  "description": "Comprehensive differentiation framework for A-level Music Technology education",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "serve": "npx http-server -p 8000"
+  },
+  "keywords": [
+    "education",
+    "music-technology",
+    "differentiation",
+    "a-level",
+    "teaching"
+  ],
+  "author": "Music Technology Education",
+  "license": "MIT"
+}

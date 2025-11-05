@@ -1,0 +1,130 @@
+{
+  "topics": [
+    {
+      "id": "recording-techniques",
+      "name": "Recording Techniques & Microphone Placement",
+      "category": "Recording",
+      "description": "Understanding microphone types, polar patterns, and placement techniques for different instruments and scenarios",
+      "keywords": ["microphones", "recording", "polar patterns", "close miking", "ambient recording"]
+    },
+    {
+      "id": "mixing-fundamentals",
+      "name": "Mixing Fundamentals",
+      "category": "Mixing",
+      "description": "Core mixing concepts including balance, EQ, compression, and spatial effects",
+      "keywords": ["mixing", "EQ", "compression", "reverb", "balance"]
+    },
+    {
+      "id": "synthesis-sound-design",
+      "name": "Synthesis & Sound Design",
+      "category": "Production",
+      "description": "Subtractive, additive, FM, and wavetable synthesis techniques",
+      "keywords": ["synthesis", "oscillators", "filters", "envelopes", "LFO"]
+    },
+    {
+      "id": "daw-workflow",
+      "name": "DAW Operations & Workflow",
+      "category": "Technology",
+      "description": "Efficient DAW navigation, session management, and production workflow",
+      "keywords": ["DAW", "workflow", "session management", "shortcuts", "organization"]
+    },
+    {
+      "id": "compression-dynamics",
+      "name": "Compression & Dynamics Processing",
+      "category": "Mixing",
+      "description": "Understanding compressors, limiters, gates, and dynamic range control",
+      "keywords": ["compression", "threshold", "ratio", "attack", "release", "dynamics"]
+    },
+    {
+      "id": "eq-frequency",
+      "name": "EQ & Frequency Management",
+      "category": "Mixing",
+      "description": "Equalization techniques for clarity, separation, and tonal shaping",
+      "keywords": ["EQ", "frequency", "filters", "bandwidth", "Q factor"]
+    },
+    {
+      "id": "midi-sequencing",
+      "name": "MIDI & Sequencing",
+      "category": "Technology",
+      "description": "MIDI programming, CC automation, and virtual instrument control",
+      "keywords": ["MIDI", "sequencing", "CC", "velocity", "quantization"]
+    },
+    {
+      "id": "audio-theory",
+      "name": "Audio Theory & Acoustics",
+      "category": "Theory",
+      "description": "Sound waves, frequency, amplitude, phase, and acoustic principles",
+      "keywords": ["acoustics", "frequency", "wavelength", "phase", "harmonics"]
+    },
+    {
+      "id": "sampling-techniques",
+      "name": "Sampling & Sample Manipulation",
+      "category": "Production",
+      "description": "Sampling methods, chopping, time-stretching, and creative sample use",
+      "keywords": ["sampling", "time-stretching", "pitch-shifting", "chopping", "loops"]
+    },
+    {
+      "id": "mastering-basics",
+      "name": "Mastering Fundamentals",
+      "category": "Mastering",
+      "description": "Final mix processing, loudness, stereo enhancement, and preparation for distribution",
+      "keywords": ["mastering", "loudness", "LUFS", "stereo width", "limiting"]
+    },
+    {
+      "id": "effects-processing",
+      "name": "Effects Processing & Signal Flow",
+      "category": "Mixing",
+      "description": "Reverb, delay, modulation effects, and understanding signal routing",
+      "keywords": ["reverb", "delay", "chorus", "flanger", "signal flow"]
+    },
+    {
+      "id": "production-techniques-electronic",
+      "name": "Electronic Music Production Techniques",
+      "category": "Production",
+      "description": "Genre-specific production methods for electronic, EDM, and dance music",
+      "keywords": ["electronic", "EDM", "sidechaining", "layering", "arrangement"]
+    },
+    {
+      "id": "production-techniques-rock",
+      "name": "Rock/Band Production Techniques",
+      "category": "Production",
+      "description": "Recording and mixing techniques for rock, indie, and band-based music",
+      "keywords": ["rock", "band recording", "drum recording", "guitar tones", "live recording"]
+    },
+    {
+      "id": "vocal-production",
+      "name": "Vocal Recording & Production",
+      "category": "Recording",
+      "description": "Vocal recording techniques, tuning, timing, and vocal processing",
+      "keywords": ["vocals", "auto-tune", "vocal comping", "de-essing", "vocal effects"]
+    },
+    {
+      "id": "audio-editing",
+      "name": "Audio Editing & Manipulation",
+      "category": "Technology",
+      "description": "Cutting, fading, crossfading, and non-destructive editing techniques",
+      "keywords": ["editing", "fades", "crossfades", "comping", "non-destructive"]
+    },
+    {
+      "id": "studio-setup",
+      "name": "Studio Setup & Signal Chain",
+      "category": "Technology",
+      "description": "Understanding audio interfaces, monitoring, and proper gain staging",
+      "keywords": ["audio interface", "monitoring", "gain staging", "signal chain", "connectivity"]
+    },
+    {
+      "id": "music-analysis",
+      "name": "Music Analysis & Critical Listening",
+      "category": "Theory",
+      "description": "Analytical listening skills and understanding production choices in commercial releases",
+      "keywords": ["analysis", "critical listening", "production analysis", "reference tracks"]
+    },
+    {
+      "id": "film-game-audio",
+      "name": "Film & Game Audio Production",
+      "category": "Production",
+      "description": "Audio for visual media, sound design, and interactive audio",
+      "keywords": ["film audio", "game audio", "sound design", "foley", "dialogue"]
+    }
+  ]
+}

@@ -1,0 +1,806 @@
+{
+  "templates": [
+    {
+      "id": "compression-dynamics-lesson",
+      "topicId": "compression-dynamics",
+      "title": "Understanding Compression & Dynamics Processing",
+      "duration": "90 minutes",
+      "levels": {
+        "foundation": {
+          "learningObjectives": [
+            "Identify what a compressor does to audio (makes loud parts quieter)",
+            "Recognize when compression is being used in music",
+            "Locate and activate a compressor plugin in a DAW"
+          ],
+          "activities": [
+            {
+              "name": "Listening Exercise: Compressed vs Uncompressed",
+              "duration": "15 mins",
+              "description": "Listen to provided audio examples (drum loops, vocals) with and without compression. Use visual aids (waveform displays) to see the difference.",
+              "scaffolding": [
+                "Pre-prepared audio examples clearly labeled",
+                "Visual comparison worksheet with screenshots",
+                "Guided listening checklist: 'Is it louder? More consistent? Less dynamic?'"
+              ]
+            },
+            {
+              "name": "Basic Compressor Operation",
+              "duration": "25 mins",
+              "description": "Follow step-by-step guide to insert compressor on a vocal track. Use preset labeled 'Gentle Vocal' and observe the gain reduction meter.",
+              "scaffolding": [
+                "Printed step-by-step guide with screenshots",
+                "Pre-loaded DAW session with tracks ready",
+                "Teacher demonstration video available for replay",
+                "Labeled diagram showing compressor controls"
+              ]
+            },
+            {
+              "name": "Guided Practice",
+              "duration": "30 mins",
+              "description": "Apply compression to provided drum and bass tracks using specified presets. Document observations using structured worksheet.",
+              "scaffolding": [
+                "Worksheet: 'Before and After' observation form",
+                "Specific presets named (e.g., 'Rock Drums', 'Punchy Bass')",
+                "Partner work encouraged",
+                "Visual meter reading guide"
+              ]
+            }
+          ],
+          "resources": {
+            "required": [
+              "DAW with stock compressor plugin",
+              "Headphones/monitors",
+              "Pre-prepared session file with audio tracks",
+              "Printed visual guides and worksheets"
+            ],
+            "support": [
+              "Glossary of key terms (threshold, ratio, gain reduction)",
+              "Visual reference poster showing compressor controls",
+              "Video tutorial for independent review"
+            ]
+          },
+          "successCriteria": [
+            "Can explain in simple terms what compression does",
+            "Can insert a compressor plugin correctly",
+            "Can apply a preset and observe gain reduction",
+            "Can hear obvious differences with compression on/off"
+          ],
+          "assessment": {
+            "formative": "Teacher observation checklist during practical activities",
+            "summative": "Complete worksheet with before/after observations"
+          }
+        },
+        "developing": {
+          "learningObjectives": [
+            "Explain the purpose of threshold and ratio controls",
+            "Apply compression to different audio sources with appropriate settings",
+            "Understand the concept of gain reduction and makeup gain",
+            "Begin to adjust attack and release times"
+          ],
+          "activities": [
+            {
+              "name": "Parameter Exploration",
+              "duration": "20 mins",
+              "description": "Systematic exploration of threshold and ratio. Use a consistent audio loop and document the effect of different settings.",
+              "scaffolding": [
+                "Parameter exploration worksheet with suggested values to try",
+                "Audio loop provided (drum beat or vocal phrase)",
+                "Guided questions: 'What happens when you lower the threshold?'"
+              ]
+            },
+            {
+              "name": "Source-Appropriate Compression",
+              "duration": "30 mins",
+              "description": "Apply compression to 4 different sources (drums, bass, vocals, acoustic guitar) with teacher-provided starting points. Adjust to achieve specified goals.",
+              "scaffolding": [
+                "Starting point settings for each source provided",
+                "Goal descriptions (e.g., 'Make the drums more punchy')",
+                "Reference tracks to compare against",
+                "Peer feedback structured form"
+              ]
+            },
+            {
+              "name": "Attack & Release Introduction",
+              "duration": "25 mins",
+              "description": "Experiment with attack and release times on a dynamic source (live drums or vocals). Use guided values and listen for transient preservation vs smoothing.",
+              "scaffolding": [
+                "Suggested attack/release values for different effects",
+                "Visual animations showing attack/release behavior",
+                "'Fast vs Slow' comparison guide"
+              ]
+            }
+          ],
+          "resources": {
+            "required": [
+              "DAW with visual compressor plugin (shows gain reduction graph)",
+              "Multi-track session with various instruments",
+              "Reference tracks demonstrating good compression"
+            ],
+            "support": [
+              "Parameter guide sheet with typical ranges",
+              "Attack/release time chart (fast/medium/slow ms values)",
+              "Troubleshooting guide for common issues"
+            ]
+          },
+          "successCriteria": [
+            "Can adjust threshold and ratio purposefully",
+            "Can explain what gain reduction represents",
+            "Can apply makeup gain to compensate for level reduction",
+            "Can begin to adjust attack/release with understanding",
+            "Demonstrates compression appropriate to source material"
+          ],
+          "assessment": {
+            "formative": "Parameter exploration worksheet completion and accuracy",
+            "summative": "Practical task: Apply compression to a multi-track session with written justification"
+          }
+        },
+        "secure": {
+          "learningObjectives": [
+            "Independently select and configure compression settings for various sources",
+            "Understand and apply attack/release times to shape transients and sustain",
+            "Explain the relationship between compression parameters",
+            "Use compression creatively for effect (parallel compression, side-chain)",
+            "Identify and correct over-compression artifacts"
+          ],
+          "activities": [
+            {
+              "name": "Compression Problem-Solving",
+              "duration": "25 mins",
+              "description": "Receive 'problem' tracks (over-dynamic vocals, thin drums, inconsistent bass). Diagnose and apply appropriate compression from scratch.",
+              "independence": "Self-directed with assessment criteria provided"
+            },
+            {
+              "name": "Attack & Release Mastery",
+              "duration": "25 mins",
+              "description": "Experiment with extreme attack/release settings to create specific effects: transient emphasis, pumping, natural smoothing. Apply to music production context.",
+              "independence": "Independent experimentation with goal-based outcomes"
+            },
+            {
+              "name": "Parallel Compression Technique",
+              "duration": "25 mins",
+              "description": "Set up parallel compression (New York compression) on drums. Balance compressed and uncompressed signals for punch and dynamics.",
+              "independence": "Following industry technique with creative application"
+            }
+          ],
+          "resources": {
+            "required": [
+              "Professional DAW session",
+              "Multiple compressor plugins (stock and character compressors)",
+              "Problem audio tracks for correction",
+              "Reference tracks from various genres"
+            ],
+            "support": [
+              "Advanced techniques guide (parallel, sidechain)",
+              "Compression troubleshooting flowchart",
+              "Genre-specific compression guides"
+            ]
+          },
+          "successCriteria": [
+            "Independently configures compression appropriate to source and context",
+            "Can explain parameter choices with technical reasoning",
+            "Uses attack/release creatively and purposefully",
+            "Demonstrates parallel compression technique",
+            "Recognizes and fixes over-compression issues",
+            "Compression serves musical intent"
+          ],
+          "assessment": {
+            "formative": "Peer review of compression choices with technical justification",
+            "summative": "Mix a provided multi-track with appropriate compression throughout, submit with written rationale"
+          }
+        },
+        "advanced": {
+          "learningObjectives": [
+            "Apply advanced compression techniques: multi-band, side-chain, serial compression",
+            "Understand and utilize compressor 'color' and harmonic characteristics",
+            "Analyze commercial productions and replicate compression approaches",
+            "Make informed decisions about when NOT to use compression",
+            "Integrate compression into a cohesive mixing strategy"
+          ],
+          "activities": [
+            {
+              "name": "Multi-Band Compression Mastery",
+              "duration": "30 mins",
+              "description": "Use multi-band compression on bass and master bus. Control specific frequency ranges independently. Understand applications in mastering context.",
+              "extension": "Research industry examples of multi-band use and present findings"
+            },
+            {
+              "name": "Side-Chain Creative Applications",
+              "duration": "30 mins",
+              "description": "Implement side-chain compression for: kick-bass ducking, vocal clarity (music ducking dialogue), creative pumping effects. Explore external vs internal keying.",
+              "extension": "Create a production-ready electronic track utilizing side-chain as a core element"
+            },
+            {
+              "name": "Production Analysis & Replication",
+              "duration": "30 mins",
+              "description": "Analyze compression in a commercial track (provide stems or similar source). Identify compression on each element. Attempt to recreate the compression approach on provided raw tracks.",
+              "extension": "Write analytical essay on compression choices in two contrasting genres"
+            }
+          ],
+          "resources": {
+            "required": [
+              "Advanced plugins: multi-band compressor, character compressors (1176, LA-2A emulations)",
+              "Commercial stems or similar professional source material",
+              "Mastering-grade metering tools",
+              "Genre-diverse reference library"
+            ],
+            "support": [
+              "Advanced compression research resources",
+              "Multi-band compression strategic guide",
+              "Industry interviews/articles on compression techniques",
+              "Compressor emulation comparison charts"
+            ]
+          },
+          "successCriteria": [
+            "Effectively implements multi-band and side-chain compression",
+            "Can articulate differences between compressor types/emulations",
+            "Analyzes and replicates professional compression techniques",
+            "Makes strategic decisions about compression in mixing context",
+            "Demonstrates mastery-level understanding of dynamics control",
+            "Work is production-ready standard"
+          ],
+          "assessment": {
+            "formative": "Production analysis presentation to class",
+            "summative": "Complete production project with comprehensive dynamics processing strategy, submit with technical commentary"
+          }
+        }
+      },
+      "commonMisconceptions": [
+        "More compression is always better (leads to lifeless mixes)",
+        "Compression makes things louder (it actually makes loud things quieter, then makeup gain compensates)",
+        "You need expensive compressors (technique matters more than gear)",
+        "All compressors are the same (different types/models have distinct characteristics)",
+        "Compression is only for fixing problems (it's also a creative tool)"
+      ],
+      "crossCurricularLinks": [
+        "Physics: Sound waves, pressure, dynamics",
+        "Mathematics: Ratios, decibels, logarithmic scales",
+        "Music: Dynamic markings, expressive performance"
+      ]
+    },
+    {
+      "id": "eq-frequency-lesson",
+      "topicId": "eq-frequency",
+      "title": "EQ & Frequency Management",
+      "duration": "90 minutes",
+      "levels": {
+        "foundation": {
+          "learningObjectives": [
+            "Understand that sound is made of different frequencies (low, mid, high)",
+            "Identify bass, midrange, and treble in audio",
+            "Use a basic EQ to boost or cut frequencies",
+            "Recognize what EQ does to the sound (brighter, darker, fuller, thinner)"
+          ],
+          "activities": [
+            {
+              "name": "Frequency Identification Game",
+              "duration": "20 mins",
+              "description": "Listen to isolated frequency bands (bass, mid, treble) from familiar songs. Match frequency ranges to descriptions (bass = 'thumpy', treble = 'bright'). Use visual frequency spectrum analyzer.",
+              "scaffolding": [
+                "Color-coded frequency chart (red=bass, yellow=mid, blue=treble)",
+                "Audio examples from well-known songs",
+                "Visual spectrum analyzer showing frequency activity",
+                "Matching worksheet with descriptions and images"
+              ]
+            },
+            {
+              "name": "Basic EQ Operations",
+              "duration": "25 mins",
+              "description": "Insert a 3-band EQ (bass/mid/treble) on vocal track. Follow guided instructions to: add brightness (boost treble), add warmth (boost bass), reduce harshness (cut mid). Use presets as starting points.",
+              "scaffolding": [
+                "Step-by-step EQ guide with screenshots",
+                "Simple 3-band EQ plugin",
+                "Clear visual markers showing bass/mid/treble positions",
+                "Before/after listening checklist"
+              ]
+            },
+            {
+              "name": "Musical EQ Practice",
+              "duration": "30 mins",
+              "description": "Apply EQ to 3 different instruments (drums, guitar, keyboard) using teacher demonstrations and presets. Goal: make each instrument more clear or change its tone.",
+              "scaffolding": [
+                "Suggested starting points for each instrument",
+                "Visual reference: frequency ranges of common instruments",
+                "Partner work: one adjusts, one listens and provides feedback",
+                "Worksheet documenting changes made"
+              ]
+            }
+          ],
+          "resources": {
+            "required": [
+              "Simple 3-band EQ or beginner-friendly parametric EQ",
+              "Visual spectrum analyzer",
+              "Pre-loaded session with various instruments",
+              "Frequency range poster"
+            ],
+            "support": [
+              "Frequency chart showing instrument ranges",
+              "Glossary: boost, cut, bass, mid, treble, brightness, warmth",
+              "Video demonstrations of EQ in action"
+            ]
+          },
+          "successCriteria": [
+            "Can identify bass, midrange, and treble frequencies",
+            "Can insert and activate an EQ plugin",
+            "Can boost and cut frequency ranges using simple EQ",
+            "Can describe changes to sound using appropriate vocabulary",
+            "Shows understanding through listening comparisons"
+          ],
+          "assessment": {
+            "formative": "Teacher observation and one-on-one discussions",
+            "summative": "Practical task: EQ three provided tracks with written description of changes"
+          }
+        },
+        "developing": {
+          "learningObjectives": [
+            "Use parametric EQ with frequency, gain, and Q controls",
+            "Identify specific problem frequencies using sweeping technique",
+            "Apply corrective EQ to improve clarity and remove muddiness",
+            "Understand the concept of frequency masking",
+            "Use high-pass and low-pass filters appropriately"
+          ],
+          "activities": [
+            {
+              "name": "Parametric EQ Exploration",
+              "duration": "25 mins",
+              "description": "Learn to adjust frequency, gain, and Q (bandwidth) controls. Use sweeping technique to find resonant frequencies. Practice narrow vs wide EQ moves.",
+              "scaffolding": [
+                "Parametric EQ parameter guide",
+                "Frequency sweeping technique demonstration video",
+                "Q value visual guide (narrow vs wide bands)",
+                "Practice audio with obvious resonances to find"
+              ]
+            },
+            {
+              "name": "Problem-Solving EQ",
+              "duration": "30 mins",
+              "description": "Receive 'problem' audio tracks: muddy kick drum, harsh vocals, boomy bass guitar. Use subtractive EQ to identify and remove problematic frequencies.",
+              "scaffolding": [
+                "Problem frequency guide for common instruments",
+                "Step-by-step troubleshooting workflow",
+                "Reference tracks showing 'fixed' versions",
+                "Frequency problem areas chart (e.g., muddiness = 200-400 Hz)"
+              ]
+            },
+            {
+              "name": "Filters & Clarity",
+              "duration": "20 mins",
+              "description": "Apply high-pass filters to remove unnecessary low frequencies from non-bass instruments. Understand when and why to filter. Create cleaner mix by reducing frequency buildup.",
+              "scaffolding": [
+                "High-pass filter placement guide by instrument",
+                "Visual demonstration of frequency buildup",
+                "Suggested filter frequencies for common sources"
+              ]
+            }
+          ],
+          "resources": {
+            "required": [
+              "Parametric EQ with visual frequency display",
+              "Problem audio tracks for correction",
+              "Multi-track session for mix clarity exercise",
+              "Frequency analyzer plugin"
+            ],
+            "support": [
+              "Instrument frequency charts",
+              "EQ troubleshooting guide",
+              "Q value reference table",
+              "High-pass filter quick reference"
+            ]
+          },
+          "successCriteria": [
+            "Can use parametric EQ controls (frequency, gain, Q) purposefully",
+            "Can identify problem frequencies using sweeping technique",
+            "Applies corrective EQ to improve audio quality",
+            "Uses high-pass filters to reduce mud and create clarity",
+            "Demonstrates understanding of frequency relationships",
+            "EQ choices improve rather than degrade audio"
+          ],
+          "assessment": {
+            "formative": "Problem-solving EQ worksheets with justifications",
+            "summative": "Fix a multi-track session with various EQ issues, explain choices"
+          }
+        },
+        "secure": {
+          "learningObjectives": [
+            "Apply both corrective and creative EQ techniques",
+            "Understand and manage frequency masking between instruments",
+            "Use EQ to create separation and space in a mix",
+            "Make informed decisions about additive vs subtractive EQ",
+            "Understand resonance, phase issues, and EQ artifacts"
+          ],
+          "activities": [
+            {
+              "name": "Frequency Masking & Mix Clarity",
+              "duration": "30 mins",
+              "description": "Address frequency masking between competing instruments (kick/bass, vocals/guitars). Use complementary EQ to create space for each element. A/B test results.",
+              "independence": "Self-directed problem-solving with mix assessment criteria"
+            },
+            {
+              "name": "Creative Tonal Shaping",
+              "duration": "30 mins",
+              "description": "Use EQ creatively to: achieve vintage tones, create lo-fi effects, emphasize character. Go beyond correction to artistic sound design.",
+              "independence": "Creative exploration with genre-based goals"
+            },
+            {
+              "name": "Mix EQ Strategy",
+              "duration": "25 mins",
+              "description": "EQ a complete multi-track mix from scratch. Make strategic decisions about where each instrument sits spectrally. Create balanced frequency distribution.",
+              "independence": "Full mixing task with professional benchmarking"
+            }
+          ],
+          "resources": {
+            "required": [
+              "Professional parametric EQs with multiple bands",
+              "Character EQs (analog emulations)",
+              "Full multi-track sessions",
+              "Reference tracks across genres",
+              "Spectrum analyzer for mix analysis"
+            ],
+            "support": [
+              "Frequency allocation strategies guide",
+              "Masking frequency chart",
+              "Genre-specific EQ approaches",
+              "Additive vs subtractive EQ philosophy article"
+            ]
+          },
+          "successCriteria": [
+            "Independently solves frequency masking issues",
+            "Uses EQ both correctively and creatively",
+            "Creates clear, balanced mixes with strategic EQ",
+            "Can explain all EQ decisions with technical reasoning",
+            "Recognizes when EQ is causing problems (phase, artifacts)",
+            "Work demonstrates mixing competency"
+          ],
+          "assessment": {
+            "formative": "Mix critique sessions with technical EQ discussion",
+            "summative": "Complete mix project with EQ strategy documentation"
+          }
+        },
+        "advanced": {
+          "learningObjectives": [
+            "Utilize advanced EQ techniques: mid-side, dynamic EQ, linear phase",
+            "Understand and apply EQ in mastering context",
+            "Analyze and replicate EQ approaches from commercial productions",
+            "Make informed choices about EQ types and algorithms",
+            "Integrate EQ into sophisticated mixing and sound design workflows"
+          ],
+          "activities": [
+            {
+              "name": "Mid-Side EQ Applications",
+              "duration": "25 mins",
+              "description": "Use mid-side EQ to process center and sides independently. Applications: widen stereo field, control vocal presence vs backing, mastering stereo enhancement.",
+              "extension": "Research M-S EQ in mastering workflows, present case studies"
+            },
+            {
+              "name": "Dynamic EQ & Frequency-Specific Compression",
+              "duration": "30 mins",
+              "description": "Implement dynamic EQ to control specific frequency ranges only when they're problematic. Compare to static EQ and multiband compression. Advanced de-essing.",
+              "extension": "Create presets for common dynamic EQ scenarios"
+            },
+            {
+              "name": "Production Analysis: EQ Strategies",
+              "duration": "30 mins",
+              "description": "Analyze EQ approaches in contrasting professional productions. Identify frequency allocation, tonal choices, and EQ techniques used. Replicate approaches on similar source material.",
+              "extension": "Written analysis comparing EQ philosophy across genres/eras"
+            }
+          ],
+          "resources": {
+            "required": [
+              "Advanced EQ plugins: mid-side, dynamic, linear phase options",
+              "Mastering-grade metering and analysis tools",
+              "Professional stems or isolated tracks",
+              "Genre-spanning reference library",
+              "Phase correlation meters"
+            ],
+            "support": [
+              "Mid-side EQ technique guide",
+              "Dynamic EQ vs multiband compression comparison",
+              "Linear phase vs minimum phase analysis",
+              "Academic articles on EQ in production",
+              "Industry mixing engineer interviews"
+            ]
+          },
+          "successCriteria": [
+            "Effectively implements advanced EQ techniques (M-S, dynamic, linear phase)",
+            "Can articulate differences between EQ types and when to use each",
+            "Demonstrates mastery-level EQ skills in mixing and mastering contexts",
+            "Analyzes and replicates professional EQ strategies",
+            "Makes sophisticated decisions about frequency management",
+            "Work meets professional production standards"
+          ],
+          "assessment": {
+            "formative": "Technical presentation on advanced EQ technique",
+            "summative": "Full production with mastering, including detailed EQ strategy document analyzing frequency management throughout"
+          }
+        }
+      },
+      "commonMisconceptions": [
+        "Always boost, never cut (subtractive EQ is often more effective)",
+        "More EQ is better (subtle changes often work best)",
+        "EQ can fix everything (some issues require different approaches)",
+        "Expensive EQs sound drastically better (technique > gear)",
+        "Boost to make things louder (compression/faders control level)"
+      ],
+      "crossCurricularLinks": [
+        "Physics: Wave frequency, harmonics, interference",
+        "Mathematics: Logarithmic scales, Hz measurements",
+        "Biology: Human hearing range and perception"
+      ]
+    },
+    {
+      "id": "recording-techniques-lesson",
+      "topicId": "recording-techniques",
+      "title": "Microphone Techniques & Recording",
+      "duration": "90 minutes",
+      "levels": {
+        "foundation": {
+          "learningObjectives": [
+            "Identify different types of microphones (dynamic, condenser)",
+            "Connect a microphone correctly to an audio interface",
+            "Position a microphone at a basic level for vocal recording",
+            "Record a clean audio signal with appropriate levels"
+          ],
+          "activities": [
+            {
+              "name": "Microphone Identification",
+              "duration": "15 mins",
+              "description": "Handle and identify different microphone types. Match microphones to their uses (dynamic for loud sources, condenser for vocals). Identify key parts: capsule, grille, connector.",
+              "scaffolding": [
+                "Labeled photographs of microphone types",
+                "Physical microphones to handle and examine",
+                "Matching worksheet: mic types to typical applications",
+                "Visual identification guide"
+              ]
+            },
+            {
+              "name": "Setup & Connection",
+              "duration": "25 mins",
+              "description": "Follow step-by-step instructions to connect microphone to audio interface, create track in DAW, enable monitoring, and check signal. Use checklist to ensure correct setup.",
+              "scaffolding": [
+                "Laminated setup checklist",
+                "Color-coded cable identification (XLR = microphone cable)",
+                "Numbered steps with photographs",
+                "Pre-configured DAW template",
+                "Teacher demonstration available"
+              ]
+            },
+            {
+              "name": "Basic Recording Practice",
+              "duration": "35 mins",
+              "description": "Record simple vocal or spoken word recording. Position microphone using teacher guidance (6 inches away, aimed at mouth). Monitor levels using meter guidance. Record several takes.",
+              "scaffolding": [
+                "Physical distance guide (ruler or marked stand)",
+                "Level meter target zones marked on screen",
+                "Simple script to read for consistency",
+                "Recording checklist: setup, levels, save, playback",
+                "Partner work: one records, one performs"
+              ]
+            }
+          ],
+          "resources": {
+            "required": [
+              "Dynamic and condenser microphones",
+              "Audio interface with clear level indicators",
+              "Microphone stands and cables",
+              "DAW with simple recording interface",
+              "Headphones for monitoring"
+            ],
+            "support": [
+              "Microphone type identification poster",
+              "Connection diagram poster",
+              "Level metering guide (green = good, yellow = caution, red = too loud)",
+              "Equipment glossary with images"
+            ]
+          },
+          "successCriteria": [
+            "Can identify dynamic and condenser microphones",
+            "Successfully connects microphone to interface and DAW",
+            "Positions microphone appropriately for vocal recording",
+            "Records audio at appropriate levels (not clipping, not too quiet)",
+            "Completes basic recording workflow independently"
+          ],
+          "assessment": {
+            "formative": "Setup checklist completion and teacher verification",
+            "summative": "Record a 30-second vocal/speech clip demonstrating proper technique"
+          }
+        },
+        "developing": {
+          "learningObjectives": [
+            "Understand microphone polar patterns (cardioid, omni, figure-8)",
+            "Apply appropriate microphone techniques for different sources",
+            "Use close-miking and ambient miking techniques",
+            "Understand and avoid common recording issues (plosives, proximity effect)",
+            "Set appropriate input gain and monitor levels effectively"
+          ],
+          "activities": [
+            {
+              "name": "Polar Pattern Exploration",
+              "duration": "20 mins",
+              "description": "Test different polar patterns by moving around microphones while recording. Observe pickup patterns and understand directional characteristics. Match patterns to recording scenarios.",
+              "scaffolding": [
+                "Polar pattern diagrams for reference",
+                "Structured testing worksheet",
+                "Audio examples demonstrating each pattern",
+                "Scenario cards matching patterns to uses"
+              ]
+            },
+            {
+              "name": "Source-Specific Techniques",
+              "duration": "35 mins",
+              "description": "Record multiple sources: acoustic guitar, vocals with pop filter, percussion. Apply appropriate techniques for each (distance, angle, mic choice). Compare different approaches.",
+              "scaffolding": [
+                "Technique guide for each source",
+                "Starting positions marked with tape",
+                "Pop filter demonstration for vocals",
+                "A/B comparison recording sheet"
+              ]
+            },
+            {
+              "name": "Problem-Solving Recording",
+              "duration": "20 mins",
+              "description": "Identify and fix common recording problems: plosives on vocals, handling noise, unwanted room sound, proximity effect on close vocals. Use problem audio examples and record improved versions.",
+              "scaffolding": [
+                "Problem audio examples with issues to identify",
+                "Solutions guide: pop filter, better technique, distance adjustment",
+                "Troubleshooting flowchart"
+              ]
+            }
+          ],
+          "resources": {
+            "required": [
+              "Microphones with different polar patterns",
+              "Pop filters and windscreens",
+              "Various sound sources (instruments, percussion)",
+              "Acoustic treatment or recording space options",
+              "Stands and positioning equipment"
+            ],
+            "support": [
+              "Polar pattern reference posters",
+              "Microphone placement guide by instrument",
+              "Common problems and solutions chart",
+              "Proximity effect explanation diagram"
+            ]
+          },
+          "successCriteria": [
+            "Can explain and demonstrate different polar patterns",
+            "Selects appropriate microphone techniques for different sources",
+            "Positions microphones with understanding of directional characteristics",
+            "Identifies and solves common recording issues",
+            "Records clean, professional-quality audio",
+            "Demonstrates understanding through technique choices"
+          ],
+          "assessment": {
+            "formative": "Practical technique demonstrations with peer feedback",
+            "summative": "Record three different sources (vocal, acoustic instrument, percussion) demonstrating appropriate technique, with written justification"
+          }
+        },
+        "secure": {
+          "learningObjectives": [
+            "Implement advanced microphone techniques: stereo miking (XY, ORTF, spaced pair)",
+            "Record multi-source sessions with multiple microphones",
+            "Understand and manage phase relationships between microphones",
+            "Make informed decisions about microphone selection and placement",
+            "Create professional-quality recordings with minimal post-processing needs"
+          ],
+          "activities": [
+            {
+              "name": "Stereo Recording Techniques",
+              "duration": "35 mins",
+              "description": "Set up and compare stereo microphone configurations: XY, ORTF, spaced pair. Record acoustic sources (acoustic guitar, piano, or ensemble). Analyze stereo width and phase coherence.",
+              "independence": "Self-directed technique implementation with quality assessment"
+            },
+            {
+              "name": "Multi-Mic Session",
+              "duration": "30 mins",
+              "description": "Record a multi-element source (drum kit, or band setup) using multiple microphones. Consider phase relationships, balance, and individual mic techniques. Create submix of recording.",
+              "independence": "Full recording session with planning and execution"
+            },
+            {
+              "name": "Creative Miking & Sound Design",
+              "duration": "20 mins",
+              "description": "Experiment with unconventional mic techniques for creative effects: room sound, distance miking, mic as effect. Create interesting sonic textures through technique.",
+              "independence": "Creative exploration with sonic goal"
+            }
+          ],
+          "resources": {
+            "required": [
+              "Matched pair microphones for stereo",
+              "Multi-channel interface (4+ inputs)",
+              "Stereo bar and mounting hardware",
+              "Various sound sources",
+              "Phase correlation meter",
+              "Quality monitoring"
+            ],
+            "support": [
+              "Stereo technique diagrams and measurements",
+              "Phase checking guide",
+              "Multi-mic recording planning template",
+              "Creative technique examples and inspiration"
+            ]
+          },
+          "successCriteria": [
+            "Successfully implements stereo microphone techniques",
+            "Records multi-source sessions with phase-coherent results",
+            "Makes sophisticated decisions about mic choice and placement",
+            "Creates professional-quality recordings",
+            "Can explain all technical choices with reasoning",
+            "Demonstrates recording competency across various scenarios"
+          ],
+          "assessment": {
+            "formative": "Stereo recording analysis and phase checking exercises",
+            "summative": "Plan and execute a multi-track recording session, deliver mixed recording with technical documentation"
+          }
+        },
+        "advanced": {
+          "learningObjectives": [
+            "Implement professional recording workflows and session management",
+            "Understand and apply advanced techniques: M-S recording, Blumlein pair, ambisonic recording",
+            "Make expert decisions about microphone selection based on frequency response and transient response",
+            "Analyze and replicate recording techniques from commercial productions",
+            "Integrate recording techniques with production and mixing strategy"
+          ],
+          "activities": [
+            {
+              "name": "Advanced Stereo: M-S & Blumlein",
+              "duration": "30 mins",
+              "description": "Set up mid-side recording configuration. Understand M-S matrix decoding. Compare to Blumlein pair (crossed figure-8). Apply to various sources and analyze results.",
+              "extension": "Research and present on specific uses of M-S in film/classical recording"
+            },
+            {
+              "name": "Microphone Characteristics Analysis",
+              "duration": "25 mins",
+              "description": "Compare multiple microphones on same source, analyzing frequency response, transient response, and character. Match microphones to sources based on technical characteristics and musical goals.",
+              "extension": "Create comparative microphone database with recordings and analysis"
+            },
+            {
+              "name": "Production Recording Analysis",
+              "duration": "30 mins",
+              "description": "Analyze recording techniques in professional productions. Identify likely mic choices and techniques. Attempt to recreate the recorded sound with available equipment.",
+              "extension": "Interview or research specific recording engineers and their techniques"
+            }
+          ],
+          "resources": {
+            "required": [
+              "Wide variety of microphones (different types, characters)",
+              "M-S decoding capability (plugin or matrix)",
+              "Figure-8 pattern microphones",
+              "Professional monitoring and analysis tools",
+              "High-quality preamps and converters",
+              "Reference recordings with technical documentation"
+            ],
+            "support": [
+              "M-S recording and decoding guide",
+              "Blumlein technique specifications",
+              "Microphone frequency response charts",
+              "Professional recording technique case studies",
+              "Recording engineer interviews and articles"
+            ]
+          },
+          "successCriteria": [
+            "Implements advanced stereo techniques (M-S, Blumlein, ambisonic)",
+            "Makes expert-level decisions about microphone selection and technique",
+            "Analyzes and replicates professional recording approaches",
+            "Creates professional-standard recordings across various scenarios",
+            "Demonstrates mastery-level understanding of recording technology",
+            "Integrates recording with overall production strategy"
+          ],
+          "assessment": {
+            "formative": "Technical presentation on advanced recording technique with demonstrations",
+            "summative": "Complete recording project (album track or equivalent) with comprehensive technical documentation analyzing all recording decisions"
+          }
+        }
+      },
+      "commonMisconceptions": [
+        "Expensive microphones always sound better (technique and appropriateness matter more)",
+        "Condenser microphones are always better than dynamics (each has appropriate uses)",
+        "Close miking is always best (distance and room sound are tools)",
+        "More microphones mean better recordings (sometimes simplicity wins)",
+        "Recording issues can always be fixed in the mix (good recording technique is foundational)"
+      ],
+      "crossCurricularLinks": [
+        "Physics: Sound waves, pressure, transduction",
+        "Engineering: Electronics, signal flow, impedance",
+        "Performance: Understanding how recording captures performance"
+      ]
+    }
+  ]
+}

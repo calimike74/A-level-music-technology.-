@@ -1,0 +1,292 @@
+{
+  "id": "lesson-example-1699999999-abc123def",
+  "topic": "Introduction to Audio Mixing",
+  "duration": "90 minutes",
+  "metadata": {
+    "author": "Example Teacher",
+    "school": "Example Sixth Form College",
+    "yearGroup": "A-Level Year 12",
+    "examBoard": "Edexcel",
+    "created": "2024-01-15T10:00:00.000Z",
+    "modified": "2024-01-15T10:00:00.000Z",
+    "version": "1.0"
+  },
+  "levels": {
+    "foundation": {
+      "learningObjectives": [
+        "Identify the main elements of a mix (vocals, drums, bass, other instruments)",
+        "Recognize when a mix sounds balanced vs unbalanced",
+        "Adjust volume levels using faders in a DAW",
+        "Understand basic panning (left, center, right)"
+      ],
+      "activities": [
+        {
+          "name": "Listening & Identification Exercise",
+          "duration": "20 mins",
+          "description": "Listen to a professionally mixed track and identify individual elements. Use visual spectrum analyzer to see frequency distribution. Complete a worksheet identifying: vocals, drums, bass, other instruments.",
+          "scaffolding": [
+            "Pre-selected commercial track with clear mix",
+            "Listening worksheet with guided questions",
+            "Visual frequency analyzer displayed on screen",
+            "Color-coded instrument chart"
+          ]
+        },
+        {
+          "name": "Basic Balance Exercise",
+          "duration": "30 mins",
+          "description": "Work with a pre-loaded 4-track session (drums, bass, guitar, vocals). Follow step-by-step guide to adjust fader levels to create basic balance. Use reference track for comparison.",
+          "scaffolding": [
+            "Simple 4-track session pre-loaded",
+            "Step-by-step fader adjustment guide with screenshots",
+            "Starting point levels provided",
+            "Reference track with good balance available",
+            "Partner work: one adjusts, one listens and provides feedback"
+          ]
+        },
+        {
+          "name": "Introduction to Panning",
+          "duration": "25 mins",
+          "description": "Learn about stereo field by listening to hard-left, center, and hard-right examples. Apply basic panning to the 4-track session following a panning map guide.",
+          "scaffolding": [
+            "Demonstration of panning extremes with headphones",
+            "Visual diagram showing stereo field (left-center-right)",
+            "Suggested panning positions for each track",
+            "Before/after listening checklist"
+          ]
+        }
+      ],
+      "resources": {
+        "required": [
+          "DAW with simple 4-track mixing session",
+          "Headphones or studio monitors",
+          "Visual spectrum analyzer plugin",
+          "Reference commercial track"
+        ],
+        "support": [
+          "Mixing basics glossary (fader, pan, balance, stereo)",
+          "Visual guide showing DAW mixer interface",
+          "Listening worksheet template",
+          "Stereo field diagram poster"
+        ]
+      },
+      "successCriteria": [
+        "Can identify main elements in a mix by listening",
+        "Can adjust faders to create basic balance",
+        "Can explain what panning does in simple terms",
+        "Completes a basic 4-track mix with appropriate levels and panning"
+      ],
+      "assessment": {
+        "formative": "Teacher observation during activities, completion of listening worksheet, peer feedback on balance",
+        "summative": "Submit mixed 4-track session with brief written description of decisions made"
+      }
+    },
+    "developing": {
+      "learningObjectives": [
+        "Explain the relationship between level, panning, and EQ in creating space in a mix",
+        "Apply gain staging principles to avoid clipping",
+        "Create effective balance across a 8-12 track session",
+        "Use reference tracks to inform mixing decisions",
+        "Begin to understand frequency masking and separation"
+      ],
+      "activities": [
+        {
+          "name": "Mix Analysis Exercise",
+          "duration": "20 mins",
+          "description": "Analyze level balance and panning in two contrasting reference tracks. Use spectrum analyzer and level meters. Document observations about how different genres approach balance differently.",
+          "scaffolding": [
+            "Two reference tracks provided (e.g., rock vs. electronic)",
+            "Analysis worksheet with specific questions",
+            "Metering tools demonstrated",
+            "Discussion prompts about genre conventions"
+          ]
+        },
+        {
+          "name": "Gain Staging Workshop",
+          "duration": "25 mins",
+          "description": "Learn proper gain staging technique. Start with a session where levels are too hot (clipping). Adjust input gains and fader levels to achieve headroom. Use metering to verify levels throughout the signal chain.",
+          "scaffolding": [
+            "Session with intentional gain structure issues",
+            "Gain staging checklist and target levels guide",
+            "Visual guide showing where to check levels",
+            "Troubleshooting flowchart for common issues"
+          ]
+        },
+        {
+          "name": "Multi-Track Mixing Practice",
+          "duration": "30 mins",
+          "description": "Mix an 8-track session from scratch. Create balance, apply panning, and ensure clean gain structure. Compare with provided reference mix. Document mixing decisions and rationale.",
+          "scaffolding": [
+            "8-track session with good recorded quality",
+            "Suggested starting points for levels and panning",
+            "Reference mix for comparison (unlabeled)",
+            "Mixing decision worksheet",
+            "Peer review structured form"
+          ]
+        }
+      ],
+      "resources": {
+        "required": [
+          "DAW with multi-track session (8-12 tracks)",
+          "Level metering plugins",
+          "Spectrum analyzer",
+          "Reference tracks from various genres",
+          "Quality monitoring (headphones or speakers)"
+        ],
+        "support": [
+          "Gain staging guide with target dB levels",
+          "Frequency chart showing instrument ranges",
+          "Genre mixing conventions reference sheet",
+          "Mixing decision template"
+        ]
+      },
+      "successCriteria": [
+        "Demonstrates proper gain staging throughout signal chain",
+        "Creates balanced mixes with appropriate levels and panning",
+        "Can explain mixing decisions with basic technical reasoning",
+        "Uses reference tracks to inform decisions",
+        "Identifies and addresses obvious frequency masking",
+        "Mix shows improvement and understanding of core concepts"
+      ],
+      "assessment": {
+        "formative": "Mixing decision worksheets, peer review discussions, teacher check-ins during work",
+        "summative": "Mix a provided 8-track session, submit mix and written explanation of approach and decisions"
+      }
+    },
+    "secure": {
+      "learningObjectives": [
+        "Independently create professional-sounding mixes with appropriate balance and space",
+        "Apply strategic EQ and panning to manage frequency masking",
+        "Make informed decisions about mix bus processing",
+        "Critically evaluate mixes using reference tracks and metering",
+        "Understand and apply mixing workflow from rough mix to final balance"
+      ],
+      "activities": [
+        {
+          "name": "Complete Mix Project",
+          "duration": "40 mins",
+          "description": "Mix a complete multi-track session (12-16 tracks) from scratch. Implement full mixing workflow: rough balance, detailed balance, panning strategy, frequency management. Use reference tracks for benchmarking.",
+          "independence": "Self-directed mixing with clear deliverable: final mix meeting professional standards. Students choose their own mixing approach and workflow."
+        },
+        {
+          "name": "Critical Listening & Revision",
+          "duration": "25 mins",
+          "description": "Take a break from your mix, then return with fresh ears. Use metering tools and reference comparison to identify areas for improvement. Implement revisions based on critical evaluation.",
+          "independence": "Independent problem identification and solution implementation using professional tools and techniques."
+        },
+        {
+          "name": "Mix Presentation & Peer Critique",
+          "duration": "20 mins",
+          "description": "Present final mix to peers. Explain mixing decisions and approach. Receive constructive feedback. Defend creative choices with technical reasoning.",
+          "independence": "Students lead discussion, articulate decisions, respond to critique professionally."
+        }
+      ],
+      "resources": {
+        "required": [
+          "Professional DAW session with 12-16 well-recorded tracks",
+          "Full mixing plugin suite",
+          "Professional metering tools (levels, spectrum, phase)",
+          "Multiple reference tracks in similar genre",
+          "Quality monitoring in treated space"
+        ],
+        "support": [
+          "Mixing workflow diagram",
+          "Advanced mixing techniques guide",
+          "Frequency allocation strategies",
+          "Mix critique checklist"
+        ]
+      },
+      "successCriteria": [
+        "Creates professional-quality mixes independently",
+        "Demonstrates complete mixing workflow",
+        "Makes strategic decisions about balance, panning, and frequency management",
+        "Can articulate and defend mixing decisions technically",
+        "Mix holds up against professional reference tracks",
+        "Shows understanding of genre conventions and mixing aesthetics"
+      ],
+      "assessment": {
+        "formative": "Self-assessment using reference comparison, peer critique sessions",
+        "summative": "Submit complete mix of 12-16 track session with written mixing report explaining workflow, decisions, and technical approach (1000 words)"
+      }
+    },
+    "advanced": {
+      "learningObjectives": [
+        "Apply advanced mixing techniques including parallel processing, automation, and mix bus strategies",
+        "Analyze and replicate mixing approaches from commercial productions",
+        "Make sophisticated decisions about mixing aesthetics and genre conventions",
+        "Deliver production-ready mixes meeting industry standards",
+        "Understand and apply mastering-ready mix preparation techniques"
+      ],
+      "activities": [
+        {
+          "name": "Professional Mix Analysis & Replication",
+          "duration": "30 mins",
+          "description": "Analyze a commercial mix in detail using advanced metering and critical listening. Identify mixing techniques used. Attempt to recreate the mixing approach on similar source material. Document analysis and replication process.",
+          "extension": "Research the mixing engineer and their techniques. Present findings to class with audio demonstrations."
+        },
+        {
+          "name": "Advanced Mixing Techniques Implementation",
+          "duration": "35 mins",
+          "description": "Implement advanced techniques in a full mix project: parallel compression on drums, bus processing, automation for dynamics and effects, advanced panning (stereo widening, mid-side). Create a mix that demonstrates mastery-level technique.",
+          "extension": "Prepare multiple mix versions (reference, loud, radio edit) demonstrating understanding of context and delivery formats."
+        },
+        {
+          "name": "Mix Mastering Preparation",
+          "duration": "20 mins",
+          "description": "Prepare mix for mastering: optimize headroom, check phase relationships, ensure clean mix bus, create stems. Understand delivery specifications and professional standards.",
+          "extension": "Research mastering process and prepare detailed technical notes for mastering engineer (real or hypothetical)."
+        }
+      ],
+      "resources": {
+        "required": [
+          "Professional DAW with advanced plugins",
+          "Commercial stems or professional-quality raw tracks",
+          "Full suite of metering and analysis tools",
+          "Treated monitoring environment",
+          "Multiple reference tracks with technical analysis",
+          "Mix stem export capability"
+        ],
+        "support": [
+          "Advanced mixing techniques research library",
+          "Mixing engineer interviews and case studies",
+          "Mix analysis templates",
+          "Industry standard delivery specifications",
+          "Mastering preparation checklist"
+        ]
+      },
+      "successCriteria": [
+        "Demonstrates mastery of advanced mixing techniques",
+        "Analyzes and replicates professional mixing approaches",
+        "Creates production-ready mixes meeting industry standards",
+        "Makes sophisticated aesthetic and technical decisions",
+        "Prepares mixes professionally for mastering or delivery",
+        "Work demonstrates understanding of professional mixing workflows and standards"
+      ],
+      "assessment": {
+        "formative": "Professional mix analysis presentation with audio examples and technical discussion",
+        "summative": "Complete mixing portfolio: (1) Analyzed commercial mix with replication attempt and technical report, (2) Original full mix demonstrating advanced techniques with comprehensive mixing documentation including workflow, technical specifications, and aesthetic decisions (2000 words + audio)"
+      }
+    }
+  },
+  "commonMisconceptions": [
+    "Louder always means better (importance of dynamics and headroom)",
+    "Mixing is just about levels (actually involves frequency, space, dynamics, effects)",
+    "You should mix with everything at maximum volume (proper gain staging is essential)",
+    "Expensive plugins make better mixes (technique and listening skills matter most)",
+    "Mixing should be done in isolation (comparing to reference tracks is crucial)"
+  ],
+  "crossCurricularLinks": [
+    "Physics: Sound waves, frequency, amplitude, acoustics",
+    "Mathematics: Decibels, logarithmic scales, ratios",
+    "Music: Arrangement, orchestration, texture",
+    "Psychology: Psychoacoustics, perception, listening fatigue"
+  ],
+  "keywords": [
+    "mixing",
+    "balance",
+    "faders",
+    "panning",
+    "gain staging",
+    "frequency masking",
+    "stereo field"
+  ]
+}
